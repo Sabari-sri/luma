@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<parameter name="browser" value="chrome"></parameter>
+<parameter name="url" value="https://magento.softwaretestingboard.com/"></parameter>
+<parameter name="firstName" value="sabari"></parameter>
+<parameter name="lastName" value="k"></parameter>
+<parameter name="gmail" value="kokokok@gmail.com"></parameter>
+<parameter name="password" value="Password@123"></parameter>
+<parameter name="confirmPassword" value="Password@123"></parameter>
+<parameter name="sortBy" value="Price"></parameter>
+<parameter name="qty" value="4"></parameter>
+<parameter name="qty1" value="2"></parameter>
+<parameter name="qty2" value="2"></parameter>
+<parameter name="company" value="greens"></parameter>
+<parameter name="street" value="thanjavur"></parameter>
+<parameter name="city" value="thanjavur"></parameter>
+<parameter name="country" value="India"></parameter>
+<parameter name="state" value="Tamil Nadu"></parameter>
+<parameter name="zipcode" value="252525"></parameter>
+<parameter name="mobile" value="8228942846"></parameter>
+<parameter name="fileName" value="finalScreenshot"></parameter>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.testNG.LumaTestng"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
